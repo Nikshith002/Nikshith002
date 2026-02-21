@@ -31,8 +31,8 @@
   <a href="mailto:nikshithtt31@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://github.com/Nikshith002">
-    <img src="https://komarev.com/ghpvc/?username=Nikshith002 &style=for-the-badge" alt="Profile Views" />
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://komarev.com/ghpvc/?username=Nikshith002&style=for-the-badge" alt="Profile Views" />
   </a>
 </p>
 
