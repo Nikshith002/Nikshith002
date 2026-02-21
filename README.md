@@ -25,7 +25,7 @@
 
 ## 🤝 Connect With Me  
 <p align="left">
-  <a href="[https://www.linkedin.com/in/y-chandana-urs-060ab7330](https://www.linkedin.com/in/%20nikshith-gowda-t-t-4a6099346)" target="_blank">
+  <a href="[https://www.linkedin.com/in/%20nikshith-gowda-t-t-4a6099346](https://www.linkedin.com/in/%20nikshith-gowda-t-t-4a6099346)" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:nikshithtt31@gmail.com">
