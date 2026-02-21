@@ -10,7 +10,7 @@
 - 🔭 Completed pursuing a course at **Pentagon Space Pvt. Ltd.**  
 - 🌱 Specializing in **Python, MySQL & Full Stack Development**  
 - 🎯 Goal: Build impactful, scalable solutions with clean code  
-- 📫 Reach me at **chanduyurs.03@gmail.com**
+- 📫 Reach me at **nikshithtt31@gmail.com**
 
 </td>
 <td>
